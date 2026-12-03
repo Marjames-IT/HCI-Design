@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect - Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+            <div>
+                <h2>EduConnect</h2>
+                <span>LEARNING MANAGEMENT SYSTEM</span>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <button class="notification" aria-label="Notifications">🔔</button>
+            <div class="profile">
+                <div class="avatar">S</div>
+                <span>Student</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#courses">My Courses</a>
+        <a href="#activities">Activities</a>
+        <a href="#grades">Grades</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="container" id="home">
+
+        <!-- WELCOME -->
+        <section class="welcome">
+            <div>
+                <h1>Welcome Back, Student! 👋</h1>
+                <p>Continue learning and achieve your goals.</p>
+            </div>
+            <div class="welcome-icon">📚</div>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon blue">📖</div>
+                <div>
+                    <h2>4</h2>
+                    <p>Enrolled Courses</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">📋</div>
+                <div>
+                    <h2>8</h2>
+                    <p>Pending Activities</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⭐</div>
+                <div>
+                    <h2>92%</h2>
+                    <p>Overall Performance</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSES -->
+        <section class="section" id="courses">
+            <div class="section-heading">
+                <div>
+                    <h2>My Courses</h2>
+                    <p>Continue where you left off.</p>
+                </div>
+                <a href="#courses" class="view-all">View All →</a>
+            </div>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700"
+                         alt="Computer programming">
+                    <div class="course-info">
+                        <span class="tag blue-tag">IT SUBJECT</span>
+                        <h3>Computer Programming</h3>
+                        <p>Learn programming fundamentals and coding skills.</p>
+
+                        <div class="progress-info">
+                            <span>Course Progress</span>
+                            <strong>75%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress blue-progress" style="width:75%"></div>
+                        </div>
+
+                        <button class="primary-btn" onclick="continueCourse('Computer Programming')">
+                            Continue Learning
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700"
+                         alt="Human computer interaction">
+                    <div class="course-info">
+                        <span class="tag green-tag">IT SUBJECT</span>
+                        <h3>Human-Computer Interaction</h3>
+                        <p>Understand user-friendly designs and interfaces.</p>
+
+                        <div class="progress-info">
+                            <span>Course Progress</span>
+                            <strong>60%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress green-progress" style="width:60%"></div>
+                        </div>
+
+                        <button class="secondary-btn" onclick="continueCourse('Human-Computer Interaction')">
+                            View Course
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700"
+                         alt="Database management">
+                    <div class="course-info">
+                        <span class="tag orange-tag">IT SUBJECT</span>
+                        <h3>Database Management</h3>
+                        <p>Explore data organization and database systems.</p>
+
+                        <div class="progress-info">
+                            <span>Course Progress</span>
+                            <strong>45%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress orange-progress" style="width:45%"></div>
+                        </div>
+
+                        <button class="secondary-btn" onclick="continueCourse('Database Management')">
+                            View Course
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ACTIVITIES AND GRADES -->
+        <section class="bottom-grid">
+
+            <div class="activity-section section" id="activities">
+                <div class="section-heading">
+                    <div>
+                        <h2>Upcoming Activities</h2>
+                        <p>Keep track of your deadlines.</p>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-icon">📝</div>
+                    <div class="activity-details">
+                        <h3>HCI Design Activity</h3>
+                        <p>Create a user-friendly web page design.</p>
+                        <span>📅 December 10, 2026</span>
+                    </div>
+                    <span class="status">Pending</span>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-icon">💻</div>
+                    <div class="activity-details">
+                        <h3>Programming Quiz</h3>
+                        <p>Complete the programming assessment.</p>
+                        <span>📅 December 12, 2026</span>
+                    </div>
+                    <span class="status">Upcoming</span>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-icon">📚</div>
+                    <div class="activity-details">
+                        <h3>Database Assignment</h3>
+                        <p>Submit your database project.</p>
+                        <span>📅 December 15, 2026</span>
+                    </div>
+                    <span class="status">Pending</span>
+                </div>
+            </div>
+
+            <!-- GRADES -->
+            <div class="grades-section section" id="grades">
+                <div class="section-heading">
+                    <div>
+                        <h2>My Grades</h2>
+                        <p>Your academic performance.</p>
+                    </div>
+                </div>
+
+                <div class="grade-card">
+                    <div>
+                        <h3>Computer Programming</h3>
+                        <p>Final Grade</p>
+                    </div>
+                    <strong class="grade">95</strong>
+                </div>
+
+                <div class="grade-card">
+                    <div>
+                        <h3>Human-Computer Interaction</h3>
+                        <p>Current Grade</p>
+                    </div>
+                    <strong class="grade">92</strong>
+                </div>
+
+                <div class="grade-card">
+                    <div>
+                        <h3>Database Management</h3>
+                        <p>Current Grade</p>
+                    </div>
+                    <strong class="grade">89</strong>
+                </div>
+
+                <div class="grade-summary">
+                    <p>Overall Average</p>
+                    <h2>92%</h2>
+                    <span>Excellent Performance! 🎉</span>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>🎓 EduConnect</h3>
+        <p>Learn. Grow. Succeed.</p>
+        <p>© 2026 EduConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
